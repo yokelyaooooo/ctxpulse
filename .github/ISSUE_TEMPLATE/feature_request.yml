@@ -1,0 +1,15 @@
+name: Feature / Agent Adapter Request
+description: Suggest a new AI coding agent path, MCP catalog entry, or rule
+labels: [enhancement]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Describe your idea
+      placeholder: Support config path / rule / reporter...
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Real-world example (redact all secrets!)

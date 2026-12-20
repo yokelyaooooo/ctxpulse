@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+*.sarif
+demo-report.html
+demo-card.svg
+demo-badge.svg
+.ctxpulse-backup/
+.DS_Store
+Thumbs.db

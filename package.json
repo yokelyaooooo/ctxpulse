@@ -1,0 +1,64 @@
+{
+  "name": "ctxpulse",
+  "version": "0.1.0",
+  "description": "The vitals & security X-ray for your AI coding agents — audit always-on token tax, secret leaks, prompt injections, rule drift, and MCP rug-pulls in 1 second. Zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "yokelyaooooo <2521800398@qq.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yokelyaooooo/ctxpulse.git"
+  },
+  "homepage": "https://github.com/yokelyaooooo/ctxpulse#readme",
+  "bugs": {
+    "url": "https://github.com/yokelyaooooo/ctxpulse/issues"
+  },
+  "keywords": [
+    "ai",
+    "mcp",
+    "claude-code",
+    "cursor",
+    "codex",
+    "gemini-cli",
+    "windsurf",
+    "copilot",
+    "agents",
+    "tokens",
+    "context-window",
+    "security",
+    "prompt-injection",
+    "secret-scanner",
+    "sarif",
+    "linter",
+    "cli"
+  ],
+  "bin": {
+    "ctxpulse": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/postbuild.mjs",
+    "dev": "tsc -p tsconfig.json --watch",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "demo": "node dist/cli.js --demo --html demo-report.html --svg demo-card.svg --badge demo-badge.svg",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

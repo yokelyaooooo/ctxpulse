@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="24" viewBox="0 0 252 24" role="img" aria-label="ctxpulse: A+ · 100/100 · 101 tok">
+  <rect width="252" height="24" rx="5" fill="#0d121a"/>
+  <rect x="74" width="178" height="24" rx="5" fill="#2dd4bf"/>
+  <rect x="74" width="8" height="24" fill="#2dd4bf"/>
+  <text x="37" y="16" text-anchor="middle" fill="#e6edf6" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700">ctxpulse</text>
+  <text x="163" y="16" text-anchor="middle" fill="#070a0f" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700">A+ · 100/100 · 101 tok</text>
+</svg>

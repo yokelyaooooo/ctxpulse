@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a bug, false positive, or crash in ctxpulse
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug or false positive.
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command run
+      placeholder: npx ctxpulse --probe
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      value: |
+        - OS:
+        - Node version:
+        - ctxpulse version:
