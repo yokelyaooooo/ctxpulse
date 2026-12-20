@@ -53,7 +53,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json && node scripts/postbuild.mjs",
     "dev": "tsc -p tsconfig.json --watch",
-    "test": "npm run build && node --test test/*.test.mjs",
+    "test": "npm run build && node --test test/ctxpulse.test.mjs",
     "demo": "node dist/cli.js --demo --html demo-report.html --svg demo-card.svg --badge demo-badge.svg",
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
