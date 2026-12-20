@@ -20,7 +20,7 @@
 
 ```bash
 # 1 秒体验（零 API Key、纯本地、内置安全演示工作区）
-npx ctxpulse --demo
+npx https://github.com/yokelyaooooo/ctxpulse/releases/download/v0.1.0/ctxpulse-0.1.0.tgz --demo
 ```
 
 </div>

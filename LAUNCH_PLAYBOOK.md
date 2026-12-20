@@ -20,7 +20,7 @@
   > - Cross-file rule conflicts, duplicates, dead paths & stale `package.json` scripts
   > - Self-contained HTML dashboard with a live What-If Token Diet Simulator + SVG Health Card + SARIF 2.1.0
   >
-  > Try the built-in synthetic demo workspace: `npx github:yokelyaooooo/ctxpulse --demo` (or clone & `node dist/cli.js --demo`). Happy to take feedback on agent paths and detection rules!
+  > Try the built-in synthetic demo workspace: `npx https://github.com/yokelyaooooo/ctxpulse/releases/download/v0.1.0/ctxpulse-0.1.0.tgz --demo` (or clone & `npm test && node dist/cli.js --demo`). Happy to take feedback on agent paths and detection rules!
 
 ---
 
@@ -31,7 +31,7 @@
   >
   > Meet **ctxpulse** — a 0-dependency, 100% local vitals & security X-ray for Claude Code, Codex, Cursor, Gemini CLI, Windsurf & Copilot.
   >
-  > `npx github:yokelyaooooo/ctxpulse --demo`
+  > `npx https://github.com/yokelyaooooo/ctxpulse/releases/download/v0.1.0/ctxpulse-0.1.0.tgz --demo`
   >
   > 🧵 What it catches in <100ms:
 - **Tweet 2 (attach `assets/dashboard-optimized.png`):**

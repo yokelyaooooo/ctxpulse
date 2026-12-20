@@ -20,7 +20,7 @@ Find out how many **always-on tokens**, **monthly dollars**, **secret leaks**, *
 
 ```bash
 # Try it right now in 1 second (zero API keys, safe built-in demo workspace)
-npx ctxpulse --demo
+npx https://github.com/yokelyaooooo/ctxpulse/releases/download/v0.1.0/ctxpulse-0.1.0.tgz --demo
 ```
 
 </div>
@@ -111,7 +111,7 @@ Existing tools are fragmented single-purpose scripts — one checks schema bytes
 
 ## Quick Start & Workflows
 
-> **Note:** Until the npm package is published, run directly from source or `npx github:yokelyaooooo/ctxpulse`.
+> **Note:** Until `ctxpulse` is published to npm, run the prebuilt release tarball directly via `npx https://github.com/yokelyaooooo/ctxpulse/releases/download/v0.1.0/ctxpulse-0.1.0.tgz` or install locally from source.
 
 ### 1. Audit your current repo + laptop
 ```bash
